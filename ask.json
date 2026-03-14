@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "name": "Infância",
+    "description": "Faça uma pergunta sobre a infância da pessoa."
+  },
+  {
+    "id": 2,
+    "name": "Hobbies",
+    "description": "Faça uma pergunta sobre os hobbies ou interesses da pessoa."
+  },
+  {
+    "id": 3,
+    "name": "Trabalho",
+    "description": "Faça uma pergunta relacionada à profissão ou rotina de trabalho."
+  },
+  {
+    "id": 4,
+    "name": "Viagem",
+    "description": "Pergunte sobre lugares que a pessoa já visitou ou gostaria de visitar."
+  },
+  {
+    "id": 5,
+    "name": "Comida",
+    "description": "Pergunte sobre hábitos alimentares ou pratos favoritos."
+  },
+  {
+    "id": 6,
+    "name": "Animais",
+    "description": "Pergunte sobre animais de estimação ou afinidade com animais."
+  },
+  {
+    "id": 7,
+    "name": "Esportes",
+    "description": "Pergunte sobre esportes praticados ou assistidos."
+  },
+  {
+    "id": 8,
+    "name": "Moda",
+    "description": "Pergunte sobre estilo de roupas ou aparência."
+  },
+  {
+    "id": 9,
+    "name": "Estudos",
+    "description": "Pergunte sobre escolaridade ou matérias favoritas."
+  },
+  {
+    "id": 10,
+    "name": "Tecnologia",
+    "description": "Pergunte sobre gadgets ou apps que a pessoa usa."
+  },
+  {
+    "id": 11,
+    "name": "Música",
+    "description": "Pergunte sobre bandas, cantores ou gêneros preferidos."
+  },
+  {
+    "id": 12,
+    "name": "Filmes",
+    "description": "Pergunte sobre filmes, séries ou atores favoritos."
+  },
+  {
+    "id": 13,
+    "name": "Personalidade",
+    "description": "Faça uma pergunta sobre o jeito ou comportamento da pessoa."
+  },
+  {
+    "id": 14,
+    "name": "Humor",
+    "description": "Pergunte sobre o tipo de humor que a pessoa gosta ou seu senso de humor."
+  },
+  {
+    "id": 15,
+    "name": "Escola",
+    "description": "Pergunte sobre memórias ou fatos da época escolar."
+  },
+  {
+    "id": 16,
+    "name": "Memórias em família",
+    "description": "Pergunte sobre histórias ou momentos em família."
+  },
+  {
+    "id": 17,
+    "name": "Viagem no tempo",
+    "description": "Pergunte como a pessoa era há 5 anos atrás."
+  },
+  {
+    "id": 18,
+    "name": "Talento oculto",
+    "description": "Pergunte sobre habilidades ou talentos que poucos conhecem."
+  },
+  {
+    "id": 19,
+    "name": "Medos",
+    "description": "Pergunte sobre fobias ou medos da pessoa."
+  },
+  {
+    "id": 20,
+    "name": "Esporte radical",
+    "description": "Pergunte se a pessoa faria ou praticaria esportes radicais."
+  },
+  {
+    "id": 21,
+    "name": "Viagem dos sonhos",
+    "description": "Pergunte sobre o destino de viagem ideal da pessoa."
+  },
+  {
+    "id": 22,
+    "name": "Culinária",
+    "description": "Pergunte se a pessoa gosta de cozinhar ou provar comidas diferentes."
+  },
+  {
+    "id": 23,
+    "name": "Superpoder",
+    "description": "Pergunte qual superpoder a pessoa gostaria de ter."
+  },
+  {
+    "id": 24,
+    "name": "Cinema",
+    "description": "Pergunte sobre o gênero de filme que a pessoa prefere."
+  },
+  {
+    "id": 25,
+    "name": "Livros",
+    "description": "Pergunte sobre livros ou autores favoritos."
+  },
+  {
+    "id": 26,
+    "name": "Sazonal",
+    "description": "Pergunte sobre a estação do ano favorita da pessoa."
+  },
+  {
+    "id": 27,
+    "name": "Estilo de vida",
+    "description": "Pergunte sobre hábitos diários ou rotina da pessoa."
+  },
+  {
+    "id": 28,
+    "name": "Saúde",
+    "description": "Pergunte sobre cuidados com saúde ou esportes praticados."
+  },
+  {
+    "id": 29,
+    "name": "Animal de estimação",
+    "description": "Pergunte se a pessoa já teve ou gostaria de ter pets."
+  },
+  {
+    "id": 30,
+    "name": "Férias",
+    "description": "Pergunte sobre viagens de férias que a pessoa já fez ou faria."
+  },
+  {
+    "id": 31,
+    "name": "Profissão dos sonhos",
+    "description": "Pergunte sobre o emprego que a pessoa sempre quis ter."
+  },
+  {
+    "id": 32,
+    "name": "Sonhos",
+    "description": "Pergunte sobre desejos ou metas pessoais."
+  },
+  {
+    "id": 33,
+    "name": "Talento artístico",
+    "description": "Pergunte sobre habilidades artísticas ou musicais."
+  },
+  {
+    "id": 34,
+    "name": "Curiosidade",
+    "description": "Pergunte sobre algo que poucos sabem sobre a pessoa."
+  },
+  {
+    "id": 35,
+    "name": "Rotina matinal",
+    "description": "Pergunte sobre hábitos ao acordar ou café da manhã."
+  },
+  {
+    "id": 36,
+    "name": "Amigos",
+    "description": "Pergunte sobre amizades ou pessoas que a influenciam."
+  },
+  {
+    "id": 37,
+    "name": "Festa",
+    "description": "Pergunte sobre festas ou celebrações favoritas."
+  },
+  {
+    "id": 38,
+    "name": "Lembrança engraçada",
+    "description": "Pergunte sobre algo engraçado que aconteceu com a pessoa."
+  },
+  {
+    "id": 39,
+    "name": "Invenção maluca",
+    "description": "Pergunte se a pessoa já imaginou inventar algo."
+  },
+  {
+    "id": 40,
+    "name": "Viagem imaginária",
+    "description": "Pergunte se a pessoa gostaria de viajar para algum lugar impossível ou fictício."
+  },
+  {
+    "id": 41,
+    "name": "Esporte favorito",
+    "description": "Pergunte sobre esportes preferidos para praticar ou assistir."
+  },
+  {
+    "id": 42,
+    "name": "Filme de infância",
+    "description": "Pergunte sobre filmes que marcaram a infância da pessoa."
+  },
+  {
+    "id": 43,
+    "name": "Guloseimas",
+    "description": "Pergunte sobre doces e comidas favoritas."
+  },
+  {
+    "id": 44,
+    "name": "Objeto especial",
+    "description": "Pergunte sobre objetos que têm valor sentimental."
+  },
+  {
+    "id": 45,
+    "name": "Tecnologia antiga",
+    "description": "Pergunte se a pessoa sente falta de tecnologias antigas."
+  },
+  {
+    "id": 46,
+    "name": "Roupa favorita",
+    "description": "Pergunte sobre peças de roupa ou estilo favorito."
+  },
+  {
+    "id": 47,
+    "name": "Animal favorito",
+    "description": "Pergunte sobre animais que a pessoa gosta ou admira."
+  },
+  {
+    "id": 48,
+    "name": "Série de TV",
+    "description": "Pergunte sobre séries que a pessoa assiste ou assistiu recentemente."
+  },
+  {
+    "id": 49,
+    "name": "Comportamento estranho",
+    "description": "Pergunte sobre hábitos ou manias curiosas."
+  },
+  {
+    "id": 50,
+    "name": "Evento histórico",
+    "description": "Pergunte sobre algum acontecimento histórico que a pessoa lembra ou se interessa."
+  }
+]

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cara a cara</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="board">
+      <ul class="deck" id="deck"></ul>
+
+      <div class="controls">
+        <div class="buttons">
+          <button type="button" id="draw-btn">Sortear uma carta</button>
+          <button type="button" id="ask-btn" disabled>Gerar pergunta</button>
+          <button type="button" id="rules">Regras</button>
+        </div>
+
+        <div id="card-generated" class="card-generated">
+          <ul id="ask-generated-list" class="ask-generated-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
